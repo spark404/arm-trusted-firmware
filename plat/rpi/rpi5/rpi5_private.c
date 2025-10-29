@@ -22,6 +22,9 @@
 					DEVICE0_SIZE,			\
 					MT_DEVICE | MT_RW | MT_SECURE)
 
+#define MAP_BL32_MEM	MAP_REGION_FLAT(BL32_MEM_BASE, BL32_MEM_SIZE,	\
+					MT_MEMORY | MT_RW | MT_SECURE)
+
 #ifdef IMAGE_BL31
 static const mmap_region_t plat_rpi5_mmap[] = {
 #ifdef MAP_SHARED_RAM
